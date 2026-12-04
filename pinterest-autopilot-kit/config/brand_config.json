@@ -1,0 +1,88 @@
+{
+  "brand_name": "Harambe Studio",
+  "pinterest_handle": "@harambestudio",
+  "default_link": "https://harambestudio.gumroad.com/",
+  "pinterest_limits": {
+    "max_batch_upload_files": 10,
+    "max_title_chars": 100,
+    "min_title_words": 4,
+    "max_title_words": 15,
+    "max_description_chars": 500,
+    "min_hashtags": 4,
+    "max_hashtags": 7,
+    "max_alt_text_chars": 500
+  },
+  "boards": [
+    "Best Of Pinterest Art",
+    "Wisdom to Make You Immortal",
+    "Male Growth Mindset",
+    "Spirit Art👽☄️",
+    "Spirit Quotes"
+  ],
+  "pillars": {
+    "A": {
+      "name": "Dark Surrealist Visual Poetry",
+      "cta": "Explore HD wallpapers, prints & dark surrealist collections → harambestudio.gumroad.com",
+      "default_boards": ["Best Of Pinterest Art"],
+      "core_hashtags": ["#SurrealSymbolism", "#VisualPoetry", "#DarkAesthetic", "#Monochrome", "#SurrealArt"],
+      "emojis": ["🖤", "🌒"]
+    },
+    "B": {
+      "name": "Emotional Mastery, Stoic/Taoist Wisdom & Mindful Masculinity",
+      "cta": "Digital guides, shadow work & self-mastery systems → harambestudio.gumroad.com",
+      "default_boards": ["Wisdom to Make You Immortal", "Male Growth Mindset"],
+      "core_hashtags": ["#EmotionalMastery", "#SelfMastery", "#StoicMindset", "#ShadowWork", "#MindfulMasculinity"],
+      "emojis": ["🖤", "🌒"]
+    },
+    "C": {
+      "name": "Cosmic / Mystic Art & Inner Awakening",
+      "cta": "Art packs, creative prompts & digital tools for deep thinkers → harambestudio.gumroad.com",
+      "default_boards": ["Spirit Art👽☄️", "Spirit Quotes"],
+      "core_hashtags": ["#CosmicSolitude", "#SpiritArt", "#MysticArt", "#InnerAwakening", "#Stillness"],
+      "emojis": ["✨", "🌊", "🟣", "🌒"]
+    }
+  },
+  "seasonal_seo_presets": {
+    "evergreen": {
+      "label": "Evergreen (No Seasonal Overlay)",
+      "keywords": [],
+      "hashtags": [],
+      "guidance": "Use pure pillar keywords and timeless poetic voice."
+    },
+    "christmas_new_year": {
+      "label": "Christmas & New Year Reset (Nov–Jan Peak)",
+      "keywords": [
+        "Christmas stillness",
+        "December reflection",
+        "winter solitude",
+        "year-end reset",
+        "New Year reset",
+        "New Year mindset",
+        "2027 vision",
+        "New Year 2027"
+      ],
+      "hashtags": [
+        "#NewYear2027",
+        "#ChristmasStillness",
+        "#DecemberReflection",
+        "#YearEndReset",
+        "#NewYearReset",
+        "#WinterSolitude",
+        "#2027Vision"
+      ],
+      "guidance": "Weave 1-2 seasonal phrases naturally into the title/caption without breaking the dark, calm literary voice, and include 2-3 seasonal hashtags alongside 3-4 core pillar hashtags. Update the year number automatically to match the upcoming year."
+    },
+    "spring_rebirth": {
+      "label": "Spring Awakening & Rebirth (Mar–May)",
+      "keywords": ["spring reset", "quiet rebirth", "shedding old skin", "new chapter", "inner renewal"],
+      "hashtags": ["#SpringReset", "#InnerRenewal", "#QuietRebirth", "#NewChapter"],
+      "guidance": "Frame transformation as shedding winter weight and quiet rebirth."
+    },
+    "autumn_shadow": {
+      "label": "Autumn Shadow Work & Solitude (Sep–Nov)",
+      "keywords": ["autumn solitude", "shadow work season", "quiet transformation", "letting go"],
+      "hashtags": ["#AutumnSolitude", "#ShadowWorkSeason", "#LettingGo", "#DarkAutumn"],
+      "guidance": "Lean into introspection, harvest, release, and shadow integration."
+    }
+  }
+}
